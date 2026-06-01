@@ -1,0 +1,4 @@
+# file: /Users/debabratadutta/StudioProjects/personal_agent/tools/system/process_manager.py
+# hypothesis_version: 6.151.9
+
+[0.1, 1024, '-', 'CPU%', 'Command', 'Created', 'Memory (MB)', 'Memory%', 'Name', 'PID', 'Status', 'Threads', 'WindowServer', 'cpu', 'cpu_percent', 'init', 'kernel', 'launchd', 'memory', 'memory_percent', 'name', 'pid', 'systemd']

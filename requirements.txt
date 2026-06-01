@@ -1,0 +1,30 @@
+# Core AI - Ollama Only
+langchain>=0.1.0
+langchain-ollama>=0.1.0
+langgraph>=0.0.20
+langchain-core>=0.1.0
+
+# Voice Recognition & TTS
+SpeechRecognition>=3.10.0
+pyttsx3>=2.90
+# pyaudio - Install separately: brew install portaudio && pip install pyaudio
+
+# System Control & Automation
+pyautogui>=0.9.54
+pynput>=1.7.6
+psutil>=5.9.0
+pillow>=10.0.0  # For pyautogui image recognition
+
+# Utilities
+python-dotenv>=1.0.0
+requests>=2.31.0
+
+# Search & Web
+duckduckgo-search>=4.0.0
+pywhatkit>=5.4
+
+# Git Operations
+gitpython>=3.1.40
+
+# Testing
+hypothesis>=6.92.0

@@ -1,0 +1,4 @@
+# file: /Users/debabratadutta/StudioProjects/personal_agent/utils/security.py
+# hypothesis_version: 6.151.9
+
+['dd ', 'mkfs', 'reboot', 'rm -rf', 'shutdown']

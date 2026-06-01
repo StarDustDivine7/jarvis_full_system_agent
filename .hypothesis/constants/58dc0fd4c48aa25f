@@ -1,0 +1,4 @@
+# file: /Users/debabratadutta/StudioProjects/personal_agent/memory/conversation_memory.py
+# hypothesis_version: 6.151.9
+
+['assistant_response', 'id', 'timestamp', 'tools_used', 'user_input']
